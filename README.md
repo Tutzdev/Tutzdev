@@ -1,10 +1,39 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Tutz.dev, back-end developer: Java, Spring Boot, Python, Flask e Django. Tema Albedo, de Ben 10.">
+  <img src="assets/banner.svg" width="100%" alt="Tutz.dev, back-end developer: Java, Spring Boot, Python, Flask e Django. Tema Albedo, de Ben 10.">
 </p>
 
 <br>
 
-<img src="assets/sec-sobre.svg" width="100%" alt="Sobre mim">
+<img src="assets/title-aliens.svg" width="100%" alt="Meus aliens favoritos">
+
+<table align="center">
+  <tr>
+    <td align="center" valign="bottom">
+      <img src="https://static.wikia.nocookie.net/ben10/images/4/48/Albedoofficial.png/revision/latest" height="230" alt="Albedo"><br>
+      <img src="assets/name-albedo.svg" width="168" alt=""><br>
+      <sub>O dono do relógio<br>e deste perfil.</sub>
+    </td>
+    <td align="center" valign="bottom">
+      <img src="https://static.wikia.nocookie.net/ben10/images/d/dd/Goop_albedo_omniverse.png/revision/latest" height="230" alt="Gosma"><br>
+      <img src="assets/name-gosma.svg" width="168" alt=""><br>
+      <sub>Toma a forma do problema:<br>Python, Flask e Django.</sub>
+    </td>
+    <td align="center" valign="bottom">
+      <img src="https://static.wikia.nocookie.net/ben10/images/e/e8/Negative_Ultimate_Humungousaur.png/revision/latest" height="230" alt="Enormossauro Supremo"><br>
+      <img src="assets/name-enormossauro.svg" width="168" alt=""><br>
+      <sub>Aguenta a carga pesada:<br>Java, Spring e PostgreSQL.</sub>
+    </td>
+    <td align="center" valign="bottom">
+      <img src="https://static.wikia.nocookie.net/ben10/images/4/4e/Alien-gallery_ultimate_swampfire.png/revision/latest" height="230" alt="Fogo Fátuo Supremo"><br>
+      <img src="assets/name-fogo-fatuo.svg" width="168" alt=""><br>
+      <sub>Se cair, volta mais forte:<br>testes, CI e retry seguro.</sub>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<img src="assets/title-sobre.svg" width="100%" alt="Sobre mim">
 
 Sou desenvolvedor **back-end** e trabalho principalmente com **Java (Spring Boot)** e **Python (Flask e Django)**.
 
@@ -37,17 +66,7 @@ public final class Tutz implements BackendDeveloper {
 
 <br>
 
-<img src="assets/sec-aliens.svg" width="100%" alt="Meus aliens favoritos">
-
-<p align="center">
-  <img src="assets/alien-gosma.svg" width="262" alt="Gosma. Adaptação: toma a forma do problema com Python, Flask e Django.">
-  <img src="assets/alien-enormossauro-supremo.svg" width="262" alt="Enormossauro Supremo. Força bruta: aguenta a carga pesada com Java, Spring e PostgreSQL.">
-  <img src="assets/alien-fogo-fatuo-supremo.svg" width="262" alt="Fogo Fátuo Supremo. Regeneração: se cair, volta mais forte com testes, CI e retry seguro.">
-</p>
-
-<br>
-
-<img src="assets/sec-principios.svg" width="100%" alt="Como eu escrevo código">
+<img src="assets/title-principios.svg" width="100%" alt="Como eu escrevo código">
 
 | Princípio | Na prática |
 | --- | --- |
@@ -61,7 +80,7 @@ public final class Tutz implements BackendDeveloper {
 
 <br>
 
-<img src="assets/sec-arquitetura.svg" width="100%" alt="Arquitetura">
+<img src="assets/title-arquitetura.svg" width="100%" alt="Arquitetura">
 
 - **Camadas com fronteiras claras:** entrada, aplicação, domínio e infraestrutura. O domínio não conhece framework.
 - **Ports & Adapters** quando o domínio pede; um **monólito modular** bem organizado antes de pensar em microsserviços.
@@ -88,7 +107,7 @@ flowchart LR
 
 <br>
 
-<img src="assets/sec-stack.svg" width="100%" alt="Arsenal">
+<img src="assets/title-stack.svg" width="100%" alt="Arsenal">
 
 <table>
   <tr>
@@ -145,7 +164,7 @@ flowchart LR
 
 <br>
 
-<img src="assets/sec-contato.svg" width="100%" alt="Transmissão">
+<img src="assets/title-contato.svg" width="100%" alt="Transmissão">
 
 Quer trocar ideia sobre back-end, arquitetura ou um projeto? Me chama:
 
@@ -160,7 +179,7 @@ Quer trocar ideia sobre back-end, arquitetura ou um projeto? Me chama:
 > *"Make it work, make it right, make it fast."* — Kent Beck
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="O original sou eu.">
+  <img src="assets/ending.svg" width="100%" alt="O original sou eu.">
 </p>
 
-<p align="center"><sub>Fan art sem fins comerciais. Ben 10 e seus personagens pertencem ao Cartoon Network.</sub></p>
+<p align="center"><sub>Projeto de fã, sem fins comerciais. Ben 10 e seus personagens pertencem ao Cartoon Network. Imagens: <a href="https://ben10.fandom.com">Ben 10 Wiki</a>.</sub></p>
