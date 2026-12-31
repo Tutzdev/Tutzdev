@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Tutz.dev, back-end developer: Java, Spring Boot, Python, Flask e Django. Tema Albedo, de Ben 10.">
+  <img src="assets/omnitrix.svg" width="100%" alt="Tutz.dev, back-end developer: Java, Spring Boot, Python, Flask e Django. Tema Albedo, de Ben 10.">
 </p>
 
 <br>
@@ -8,25 +8,31 @@
 
 <table align="center">
   <tr>
-    <td align="center" valign="bottom">
-      <img src="https://static.wikia.nocookie.net/ben10/images/4/48/Albedoofficial.png/revision/latest" height="230" alt="Albedo"><br>
+    <td align="center" valign="bottom"><img src="https://static.wikia.nocookie.net/ben10/images/4/48/Albedoofficial.png/revision/latest" height="230" alt="Albedo"></td>
+    <td align="center" valign="bottom"><img src="https://static.wikia.nocookie.net/ben10/images/d/dd/Goop_albedo_omniverse.png/revision/latest" height="230" alt="Gosma"></td>
+    <td align="center" valign="bottom"><img src="https://static.wikia.nocookie.net/ben10/images/e/e8/Negative_Ultimate_Humungousaur.png/revision/latest" height="230" alt="Enormossauro Supremo"></td>
+    <td align="center" valign="bottom"><img src="https://static.wikia.nocookie.net/ben10/images/4/4e/Alien-gallery_ultimate_swampfire.png/revision/latest" height="230" alt="Fogo Fátuo Supremo"></td>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
       <img src="assets/name-albedo.svg" width="168" alt=""><br>
-      <sub>O dono do relógio<br>e deste perfil.</sub>
+      <b>Do zero à produção</b><br>
+      <sub>Criei o <a href="https://gomoprecos.com.br">Gomo</a>, um comparador de preços que está no ar, com mais de 2.300 testes.</sub>
     </td>
-    <td align="center" valign="bottom">
-      <img src="https://static.wikia.nocookie.net/ben10/images/d/dd/Goop_albedo_omniverse.png/revision/latest" height="230" alt="Gosma"><br>
+    <td align="center" valign="top">
       <img src="assets/name-gosma.svg" width="168" alt=""><br>
-      <sub>Toma a forma do problema:<br>Python, Flask e Django.</sub>
+      <b>Eu me adapto</b><br>
+      <sub>O <a href="https://github.com/Tutzdev/fluxo">Fluxo</a> lê extratos de banco bagunçados e aprende com cada correção.</sub>
     </td>
-    <td align="center" valign="bottom">
-      <img src="https://static.wikia.nocookie.net/ben10/images/e/e8/Negative_Ultimate_Humungousaur.png/revision/latest" height="230" alt="Enormossauro Supremo"><br>
+    <td align="center" valign="top">
       <img src="assets/name-enormossauro.svg" width="168" alt=""><br>
-      <sub>Aguenta a carga pesada:<br>Java, Spring e PostgreSQL.</sub>
+      <b>Aguento a multidão</b><br>
+      <sub>No <a href="https://github.com/Tutzdev/seat-reservation">Seat Reservation</a>, mil pessoas podem clicar no mesmo assento: só uma leva.</sub>
     </td>
-    <td align="center" valign="bottom">
-      <img src="https://static.wikia.nocookie.net/ben10/images/4/4e/Alien-gallery_ultimate_swampfire.png/revision/latest" height="230" alt="Fogo Fátuo Supremo"><br>
+    <td align="center" valign="top">
       <img src="assets/name-fogo-fatuo.svg" width="168" alt=""><br>
-      <sub>Se cair, volta mais forte:<br>testes, CI e retry seguro.</sub>
+      <b>Caiu? Eu volto</b><br>
+      <sub>O <a href="https://github.com/Tutzdev/webhook-relay">Webhook Relay</a> reenvia o que falhou, sem sobrecarregar quem recebe.</sub>
     </td>
   </tr>
 </table>
