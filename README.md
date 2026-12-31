@@ -4,7 +4,7 @@
 
 <br>
 
-<img src="assets/title-aliens.svg" width="100%" alt="Meus aliens favoritos">
+<img src="assets/bar-aliens.svg" width="100%" alt="Meus aliens favoritos">
 
 <table align="center">
   <tr>
@@ -15,22 +15,22 @@
   </tr>
   <tr>
     <td align="center" valign="top">
-      <img src="assets/name-albedo.svg" width="168" alt=""><br>
+      <img src="assets/tag-albedo.svg" width="168" alt=""><br>
       <b>Do zero à produção</b><br>
       <sub>Criei o <a href="https://gomoprecos.com.br">Gomo</a>, um comparador de preços que está no ar, com mais de 2.300 testes.</sub>
     </td>
     <td align="center" valign="top">
-      <img src="assets/name-gosma.svg" width="168" alt=""><br>
+      <img src="assets/tag-gosma.svg" width="168" alt=""><br>
       <b>Eu me adapto</b><br>
       <sub>O <a href="https://github.com/Tutzdev/fluxo">Fluxo</a> lê extratos de banco bagunçados e aprende com cada correção.</sub>
     </td>
     <td align="center" valign="top">
-      <img src="assets/name-enormossauro.svg" width="168" alt=""><br>
+      <img src="assets/tag-enormossauro.svg" width="168" alt=""><br>
       <b>Aguento a multidão</b><br>
       <sub>No <a href="https://github.com/Tutzdev/seat-reservation">Seat Reservation</a>, mil pessoas podem clicar no mesmo assento: só uma leva.</sub>
     </td>
     <td align="center" valign="top">
-      <img src="assets/name-fogo-fatuo.svg" width="168" alt=""><br>
+      <img src="assets/tag-fogo-fatuo.svg" width="168" alt=""><br>
       <b>Caiu? Eu volto</b><br>
       <sub>O <a href="https://github.com/Tutzdev/webhook-relay">Webhook Relay</a> reenvia o que falhou, sem sobrecarregar quem recebe.</sub>
     </td>
@@ -39,7 +39,7 @@
 
 <br>
 
-<img src="assets/title-sobre.svg" width="100%" alt="Sobre mim">
+<img src="assets/bar-sobre.svg" width="100%" alt="Sobre mim">
 
 Sou desenvolvedor **back-end** e trabalho principalmente com **Java (Spring Boot)** e **Python (Flask e Django)**.
 
@@ -72,7 +72,7 @@ public final class Tutz implements BackendDeveloper {
 
 <br>
 
-<img src="assets/title-principios.svg" width="100%" alt="Como eu escrevo código">
+<img src="assets/bar-principios.svg" width="100%" alt="Como eu escrevo código">
 
 | Princípio | Na prática |
 | --- | --- |
@@ -86,7 +86,7 @@ public final class Tutz implements BackendDeveloper {
 
 <br>
 
-<img src="assets/title-arquitetura.svg" width="100%" alt="Arquitetura">
+<img src="assets/bar-arquitetura.svg" width="100%" alt="Arquitetura">
 
 - **Camadas com fronteiras claras:** entrada, aplicação, domínio e infraestrutura. O domínio não conhece framework.
 - **Ports & Adapters** quando o domínio pede; um **monólito modular** bem organizado antes de pensar em microsserviços.
@@ -113,64 +113,64 @@ flowchart LR
 
 <br>
 
-<img src="assets/title-stack.svg" width="100%" alt="Arsenal">
+<img src="assets/bar-stack.svg" width="100%" alt="Arsenal">
 
 <table>
   <tr>
     <td><b>Linguagens</b></td>
     <td>
-      <img src="assets/stack/java.svg" width="88" alt="Java 21">
-      <img src="assets/stack/python.svg" width="88" alt="Python">
-      <img src="assets/stack/sql.svg" width="88" alt="SQL">
+      <img src="assets/tech/java.svg" width="88" alt="Java 21">
+      <img src="assets/tech/python.svg" width="88" alt="Python">
+      <img src="assets/tech/sql.svg" width="88" alt="SQL">
     </td>
   </tr>
   <tr>
     <td><b>Java</b></td>
     <td>
-      <img src="assets/stack/spring-boot.svg" width="88" alt="Spring Boot">
-      <img src="assets/stack/spring-security.svg" width="88" alt="Spring Security">
-      <img src="assets/stack/spring-data-jpa.svg" width="88" alt="Spring Data JPA">
-      <img src="assets/stack/hibernate.svg" width="88" alt="Hibernate">
-      <img src="assets/stack/maven.svg" width="88" alt="Maven">
+      <img src="assets/tech/spring-boot.svg" width="88" alt="Spring Boot">
+      <img src="assets/tech/spring-security.svg" width="88" alt="Spring Security">
+      <img src="assets/tech/spring-data-jpa.svg" width="88" alt="Spring Data JPA">
+      <img src="assets/tech/hibernate.svg" width="88" alt="Hibernate">
+      <img src="assets/tech/maven.svg" width="88" alt="Maven">
     </td>
   </tr>
   <tr>
     <td><b>Python</b></td>
     <td>
-      <img src="assets/stack/flask.svg" width="88" alt="Flask">
-      <img src="assets/stack/django.svg" width="88" alt="Django">
+      <img src="assets/tech/flask.svg" width="88" alt="Flask">
+      <img src="assets/tech/django.svg" width="88" alt="Django">
     </td>
   </tr>
   <tr>
     <td><b>Dados</b></td>
     <td>
-      <img src="assets/stack/postgresql.svg" width="88" alt="PostgreSQL">
-      <img src="assets/stack/flyway.svg" width="88" alt="Flyway">
+      <img src="assets/tech/postgresql.svg" width="88" alt="PostgreSQL">
+      <img src="assets/tech/flyway.svg" width="88" alt="Flyway">
     </td>
   </tr>
   <tr>
     <td><b>Testes</b></td>
     <td>
-      <img src="assets/stack/junit5.svg" width="88" alt="JUnit 5">
-      <img src="assets/stack/mockito.svg" width="88" alt="Mockito">
-      <img src="assets/stack/pytest.svg" width="88" alt="Pytest">
+      <img src="assets/tech/junit5.svg" width="88" alt="JUnit 5">
+      <img src="assets/tech/mockito.svg" width="88" alt="Mockito">
+      <img src="assets/tech/pytest.svg" width="88" alt="Pytest">
     </td>
   </tr>
   <tr>
     <td><b>Infra</b></td>
     <td>
-      <img src="assets/stack/docker.svg" width="88" alt="Docker">
-      <img src="assets/stack/github-actions.svg" width="88" alt="GitHub Actions">
-      <img src="assets/stack/nginx.svg" width="88" alt="Nginx">
-      <img src="assets/stack/linux.svg" width="88" alt="Linux">
-      <img src="assets/stack/git.svg" width="88" alt="Git">
+      <img src="assets/tech/docker.svg" width="88" alt="Docker">
+      <img src="assets/tech/github-actions.svg" width="88" alt="GitHub Actions">
+      <img src="assets/tech/nginx.svg" width="88" alt="Nginx">
+      <img src="assets/tech/linux.svg" width="88" alt="Linux">
+      <img src="assets/tech/git.svg" width="88" alt="Git">
     </td>
   </tr>
 </table>
 
 <br>
 
-<img src="assets/title-contato.svg" width="100%" alt="Transmissão">
+<img src="assets/bar-contato.svg" width="100%" alt="Transmissão">
 
 Quer trocar ideia sobre back-end, arquitetura ou um projeto? Me chama:
 
@@ -185,7 +185,7 @@ Quer trocar ideia sobre back-end, arquitetura ou um projeto? Me chama:
 > *"Make it work, make it right, make it fast."* — Kent Beck
 
 <p align="center">
-  <img src="assets/ending.svg" width="100%" alt="O original sou eu.">
+  <img src="assets/outro.svg" width="100%" alt="O original sou eu.">
 </p>
 
 <p align="center"><sub>Projeto de fã, sem fins comerciais. Ben 10 e seus personagens pertencem ao Cartoon Network. Imagens: <a href="https://ben10.fandom.com">Ben 10 Wiki</a>.</sub></p>
