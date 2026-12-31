@@ -1,17 +1,10 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Tutz.dev: back-end developer, Java e Python">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/foco-back--end-A6FF1A?style=flat-square&labelColor=0B110B" alt="Foco: back-end">
-  <img src="https://img.shields.io/badge/java-spring_boot-A6FF1A?style=flat-square&labelColor=0B110B" alt="Java e Spring Boot">
-  <img src="https://img.shields.io/badge/python-flask_·_django-A6FF1A?style=flat-square&labelColor=0B110B" alt="Python, Flask e Django">
-  <img src="https://img.shields.io/badge/mindset-clean_code-A6FF1A?style=flat-square&labelColor=0B110B" alt="Clean Code">
+  <img src="assets/header.svg" width="100%" alt="Tutz.dev, back-end developer: Java, Spring Boot, Python, Flask e Django. Tema Albedo, de Ben 10.">
 </p>
 
 <br>
 
-<img src="assets/sec-sobre.svg" width="100%" alt="01 // Sobre mim">
+<img src="assets/sec-sobre.svg" width="100%" alt="Sobre mim">
 
 Sou desenvolvedor **back-end** e trabalho principalmente com **Java (Spring Boot)** e **Python (Flask e Django)**.
 
@@ -44,7 +37,17 @@ public final class Tutz implements BackendDeveloper {
 
 <br>
 
-<img src="assets/sec-principios.svg" width="100%" alt="02 // Como eu escrevo código">
+<img src="assets/sec-aliens.svg" width="100%" alt="Meus aliens favoritos">
+
+<p align="center">
+  <img src="assets/alien-gosma.svg" width="262" alt="Gosma. Adaptação: toma a forma do problema com Python, Flask e Django.">
+  <img src="assets/alien-enormossauro-supremo.svg" width="262" alt="Enormossauro Supremo. Força bruta: aguenta a carga pesada com Java, Spring e PostgreSQL.">
+  <img src="assets/alien-fogo-fatuo-supremo.svg" width="262" alt="Fogo Fátuo Supremo. Regeneração: se cair, volta mais forte com testes, CI e retry seguro.">
+</p>
+
+<br>
+
+<img src="assets/sec-principios.svg" width="100%" alt="Como eu escrevo código">
 
 | Princípio | Na prática |
 | --- | --- |
@@ -58,7 +61,7 @@ public final class Tutz implements BackendDeveloper {
 
 <br>
 
-<img src="assets/sec-arquitetura.svg" width="100%" alt="03 // Arquitetura">
+<img src="assets/sec-arquitetura.svg" width="100%" alt="Arquitetura">
 
 - **Camadas com fronteiras claras:** entrada, aplicação, domínio e infraestrutura. O domínio não conhece framework.
 - **Ports & Adapters** quando o domínio pede; um **monólito modular** bem organizado antes de pensar em microsserviços.
@@ -68,7 +71,7 @@ public final class Tutz implements BackendDeveloper {
 - **CI/CD** com GitHub Actions e deploy em VPS Linux com Nginx como proxy reverso.
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#0B110B','primaryTextColor':'#E9FFD6','primaryBorderColor':'#A6FF1A','lineColor':'#A6FF1A','clusterBkg':'#070B07','clusterBorder':'#3E5E2C','edgeLabelBackground':'#0B110B','fontFamily':'monospace'}}}%%
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#17131A','primaryTextColor':'#F4F0F2','primaryBorderColor':'#FF1F3D','lineColor':'#FF1F3D','clusterBkg':'#0D0B0E','clusterBorder':'#7A0A1B','edgeLabelBackground':'#17131A','fontFamily':'monospace'}}}%%
 flowchart LR
     C([Cliente]) -->|HTTP / JSON| IN
     subgraph APP[Aplicação]
@@ -85,77 +88,79 @@ flowchart LR
 
 <br>
 
-<img src="assets/sec-stack.svg" width="100%" alt="04 // Arsenal">
+<img src="assets/sec-stack.svg" width="100%" alt="Arsenal">
 
 <table>
   <tr>
     <td><b>Linguagens</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Java_21-0B110B?style=for-the-badge&logo=openjdk&logoColor=A6FF1A" alt="Java 21">
-      <img src="https://img.shields.io/badge/Python-0B110B?style=for-the-badge&logo=python&logoColor=A6FF1A" alt="Python">
-      <img src="https://img.shields.io/badge/SQL-0B110B?style=for-the-badge&logo=postgresql&logoColor=A6FF1A" alt="SQL">
+      <img src="assets/stack/java.svg" width="88" alt="Java 21">
+      <img src="assets/stack/python.svg" width="88" alt="Python">
+      <img src="assets/stack/sql.svg" width="88" alt="SQL">
     </td>
   </tr>
   <tr>
     <td><b>Java</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Spring_Boot-0B110B?style=for-the-badge&logo=springboot&logoColor=A6FF1A" alt="Spring Boot">
-      <img src="https://img.shields.io/badge/Spring_Security-0B110B?style=for-the-badge&logo=springsecurity&logoColor=A6FF1A" alt="Spring Security">
-      <img src="https://img.shields.io/badge/Spring_Data_JPA-0B110B?style=for-the-badge&logo=spring&logoColor=A6FF1A" alt="Spring Data JPA">
-      <img src="https://img.shields.io/badge/Hibernate-0B110B?style=for-the-badge&logo=hibernate&logoColor=A6FF1A" alt="Hibernate">
-      <img src="https://img.shields.io/badge/Maven-0B110B?style=for-the-badge&logo=apachemaven&logoColor=A6FF1A" alt="Maven">
+      <img src="assets/stack/spring-boot.svg" width="88" alt="Spring Boot">
+      <img src="assets/stack/spring-security.svg" width="88" alt="Spring Security">
+      <img src="assets/stack/spring-data-jpa.svg" width="88" alt="Spring Data JPA">
+      <img src="assets/stack/hibernate.svg" width="88" alt="Hibernate">
+      <img src="assets/stack/maven.svg" width="88" alt="Maven">
     </td>
   </tr>
   <tr>
     <td><b>Python</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Flask-0B110B?style=for-the-badge&logo=flask&logoColor=A6FF1A" alt="Flask">
-      <img src="https://img.shields.io/badge/Django-0B110B?style=for-the-badge&logo=django&logoColor=A6FF1A" alt="Django">
+      <img src="assets/stack/flask.svg" width="88" alt="Flask">
+      <img src="assets/stack/django.svg" width="88" alt="Django">
     </td>
   </tr>
   <tr>
     <td><b>Dados</b></td>
     <td>
-      <img src="https://img.shields.io/badge/PostgreSQL-0B110B?style=for-the-badge&logo=postgresql&logoColor=A6FF1A" alt="PostgreSQL">
-      <img src="https://img.shields.io/badge/Flyway-0B110B?style=for-the-badge&logo=flyway&logoColor=A6FF1A" alt="Flyway">
+      <img src="assets/stack/postgresql.svg" width="88" alt="PostgreSQL">
+      <img src="assets/stack/flyway.svg" width="88" alt="Flyway">
     </td>
   </tr>
   <tr>
     <td><b>Testes</b></td>
     <td>
-      <img src="https://img.shields.io/badge/JUnit_5-0B110B?style=for-the-badge&logo=junit5&logoColor=A6FF1A" alt="JUnit 5">
-      <img src="https://img.shields.io/badge/Mockito-0B110B?style=for-the-badge&logo=java&logoColor=A6FF1A" alt="Mockito">
-      <img src="https://img.shields.io/badge/Pytest-0B110B?style=for-the-badge&logo=pytest&logoColor=A6FF1A" alt="Pytest">
+      <img src="assets/stack/junit5.svg" width="88" alt="JUnit 5">
+      <img src="assets/stack/mockito.svg" width="88" alt="Mockito">
+      <img src="assets/stack/pytest.svg" width="88" alt="Pytest">
     </td>
   </tr>
   <tr>
     <td><b>Infra</b></td>
     <td>
-      <img src="https://img.shields.io/badge/Docker-0B110B?style=for-the-badge&logo=docker&logoColor=A6FF1A" alt="Docker">
-      <img src="https://img.shields.io/badge/GitHub_Actions-0B110B?style=for-the-badge&logo=githubactions&logoColor=A6FF1A" alt="GitHub Actions">
-      <img src="https://img.shields.io/badge/Nginx-0B110B?style=for-the-badge&logo=nginx&logoColor=A6FF1A" alt="Nginx">
-      <img src="https://img.shields.io/badge/Linux-0B110B?style=for-the-badge&logo=linux&logoColor=A6FF1A" alt="Linux">
-      <img src="https://img.shields.io/badge/Git-0B110B?style=for-the-badge&logo=git&logoColor=A6FF1A" alt="Git">
+      <img src="assets/stack/docker.svg" width="88" alt="Docker">
+      <img src="assets/stack/github-actions.svg" width="88" alt="GitHub Actions">
+      <img src="assets/stack/nginx.svg" width="88" alt="Nginx">
+      <img src="assets/stack/linux.svg" width="88" alt="Linux">
+      <img src="assets/stack/git.svg" width="88" alt="Git">
     </td>
   </tr>
 </table>
 
 <br>
 
-<img src="assets/sec-contato.svg" width="100%" alt="05 // Transmissão">
+<img src="assets/sec-contato.svg" width="100%" alt="Transmissão">
 
 Quer trocar ideia sobre back-end, arquitetura ou um projeto? Me chama:
 
 <p>
-  <a href="https://github.com/Tutzdev"><img src="https://img.shields.io/badge/GitHub-Tutzdev-0B110B?style=for-the-badge&logo=github&logoColor=A6FF1A&labelColor=0B110B&color=1A2A12" alt="GitHub Tutzdev"></a>
+  <a href="https://github.com/Tutzdev"><img src="https://img.shields.io/badge/GitHub-Tutzdev-17131A?style=for-the-badge&logo=github&logoColor=FF1F3D&labelColor=17131A&color=7A0A1B" alt="GitHub Tutzdev"></a>
   <!-- Coloque seu LinkedIn e e-mail aqui:
-  <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0B110B?style=for-the-badge&logo=linkedin&logoColor=A6FF1A" alt="LinkedIn"></a>
-  <a href="mailto:SEU@EMAIL.COM"><img src="https://img.shields.io/badge/E--mail-0B110B?style=for-the-badge&logo=gmail&logoColor=A6FF1A" alt="E-mail"></a>
+  <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-17131A?style=for-the-badge&logo=linkedin&logoColor=FF1F3D" alt="LinkedIn"></a>
+  <a href="mailto:SEU@EMAIL.COM"><img src="https://img.shields.io/badge/E--mail-17131A?style=for-the-badge&logo=gmail&logoColor=FF1F3D" alt="E-mail"></a>
   -->
 </p>
 
 > *"Make it work, make it right, make it fast."* — Kent Beck
 
 <p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Fim da transmissão">
+  <img src="assets/footer.svg" width="100%" alt="O original sou eu.">
 </p>
+
+<p align="center"><sub>Fan art sem fins comerciais. Ben 10 e seus personagens pertencem ao Cartoon Network.</sub></p>
